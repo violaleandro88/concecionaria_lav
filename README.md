@@ -1,60 +1,11 @@
 🚗🏍️ Concesionaria de Autos y Motos
-📘 Descripción
 
-Este proyecto implementa una aplicación de consola en Java que simula el funcionamiento básico de una concesionaria de vehículos.
-El programa permite gestionar una lista de autos y motos, mostrando información relevante como:
+Este proyecto implementa una aplicación de consola en Java que simula el funcionamiento de una concesionaria de vehículos. Permite gestionar autos y motos, identificar el vehículo más caro y más barato, buscar modelos que contengan una letra específica y mostrar listados ordenados por precio y por orden natural (marca y modelo). Está desarrollado con principios de Programación Orientada a Objetos para lograr un código modular y legible.
 
-El vehículo más caro
+📘 Conceptos técnicos aplicados
 
-El vehículo más barato
-
-Vehículos cuyo modelo contiene determinada letra
-
-Listados ordenados por precio
-
-Listados ordenados por orden natural (marca y modelo)
-
-La aplicación fue desarrollada aplicando principios de Programación Orientada a Objetos, y utilizando herramientas como Lombok, Framework Collections y la API Stream, logrando un código modular, legible y eficiente.
+POO (clases y objetos, herencia, polimorfismo, encapsulamiento) — Relaciones entre clases — Ordenamiento y filtrado de colecciones — Uso de streams para procesamiento funcional — Formateo de datos (precios en moneda local).
 
 🛠️ Tecnologías y herramientas utilizadas
-Lenguaje
 
-Java
-
-Lombok
-
-Generación automática de:
-
-Constructores
-
-Getters y setters
-
-Métodos toString()
-
-Reducción del código repetitivo.
-
-Framework Collections
-
-Uso de List y ArrayList para administrar dinámicamente objetos Vehiculo.
-
-API Stream
-
-Operaciones funcionales para trabajar con colecciones, aplicando métodos como:
-
-filter()
-
-sorted()
-
-forEach()
-
-max()
-
-min()
-
-mapToDouble()
-
-Estas funciones permiten realizar búsquedas, filtrados y ordenamientos de manera expresiva y eficiente.
-
-NumberFormat y Locale (es-AR)
-
-Formateo de precios en moneda local (pesos argentinos).
+Java — Lombok (constructores, getters, setters y toString automáticos) — Java Collections Framework (List y ArrayList) — API Stream (filter, sorted, forEach, max, min, mapToDouble) — NumberFormat + Locale es-AR para formato de moneda.
